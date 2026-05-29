@@ -14,8 +14,6 @@ public class MarketingController {
     @Autowired
     private EduSmartAIService aiService;
 
-    // Endpoint GET que recibe parámetros de la URL (?tema=X&audiencia=Y)
-    // Retorna únicamente un String (texto plano), sin usar JSON.
     @GetMapping("/publicidad")
     public String obtenerPublicidad(
             @RequestParam("tema") String tema,
